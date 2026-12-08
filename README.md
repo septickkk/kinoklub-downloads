@@ -4,6 +4,8 @@
 
 **[Скачать Киноклуб 0.1.10 для Windows x64](https://github.com/septickkk/kinoklub-downloads/releases/download/v0.1.10/kinoklub-windows-0.1.10-x64.zip)** · [Последний выпуск](https://github.com/septickkk/kinoklub-downloads/releases/latest) · [Открыть Киноклуб в браузере](https://kinoklub-sinhron.pages.dev/)
 
+> **[☕ Угостить автора кофе](https://www.donationalerts.com/r/septickkk)** · Поддержать разработку Киноклуба через DonationAlerts.
+
 ## Установка
 
 1. Скачайте ZIP на странице релиза.
@@ -51,12 +53,6 @@
 ![Настройки цветов, языка и обновления Киноклуба](screenshots/settings.png)
 
 В интерфейсе показаны кадры из *Big Buck Bunny*, один из них обрезан для карточки. © 2008 Blender Foundation / www.bigbuckbunny.org. [О фильме](https://peach.blender.org/about/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
-
-## ☕ Поддержать Киноклуб
-
-Если вам нравится смотреть вместе, можете угостить автора кофе и поддержать работу над Киноклубом.
-
-**[☕ Угостить кофе на DonationAlerts](https://www.donationalerts.com/r/septickkk)**
 
 ## Поддержка
 
