@@ -52,6 +52,12 @@
 
 В интерфейсе показаны кадры из *Big Buck Bunny*, один из них обрезан для карточки. © 2008 Blender Foundation / www.bigbuckbunny.org. [О фильме](https://peach.blender.org/about/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
+## ☕ Поддержать Киноклуб
+
+Если вам нравится смотреть вместе, можете угостить автора кофе и поддержать работу над Киноклубом.
+
+**[☕ Угостить кофе на DonationAlerts](https://www.donationalerts.com/r/septickkk)**
+
 ## Поддержка
 
 Если что-то не получается, опишите шаги, версию Киноклуба и Windows. В публичные обращения достаточно приложить скриншот ошибки. Коды входа и ссылки на закрытые комнаты содержат данные для доступа. [Сообщить о проблеме](https://github.com/septickkk/kinoklub-downloads/issues/new)
