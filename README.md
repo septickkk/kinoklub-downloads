@@ -2,7 +2,7 @@
 
 Смотрите видео вместе с друзьями в синхронном плеере. Создайте комнату, отправьте приглашение и общайтесь в чате во время просмотра. В Киноклубе также есть каталог фильмов, сериалов и аниме, история просмотров и персональные рекомендации.
 
-**[Скачать Киноклуб 0.1.10 для Windows x64](https://github.com/septickkk/kinoklub-downloads/releases/download/v0.1.10/kinoklub-windows-0.1.10-x64.zip)** · [Последний выпуск](https://github.com/septickkk/kinoklub-downloads/releases/latest) · [Открыть Киноклуб в браузере](https://kinoklub-sinhron.pages.dev/)
+**[Скачать Киноклуб 0.1.11 для Windows x64](https://github.com/septickkk/kinoklub-downloads/releases/download/v0.1.11/kinoklub-windows-0.1.11-x64.zip)** · [Последний выпуск](https://github.com/septickkk/kinoklub-downloads/releases/latest) · [Открыть Киноклуб в браузере](https://kinoklub-sinhron.pages.dev/)
 
 > **[☕ Угостить автора кофе](https://www.donationalerts.com/r/septickkk)** · Поддержать разработку Киноклуба через DonationAlerts.
 
